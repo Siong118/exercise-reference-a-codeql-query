@@ -2,7 +2,7 @@ name: Grading workflow
 on:
   push:
     paths:
-      - ".github/codeql/codeql-config.yml"
+      - ".github/workflows/codeQL.yml"
   workflow_dispatch:
 
 jobs:
